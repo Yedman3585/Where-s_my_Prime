@@ -1,0 +1,6 @@
+# local environment
+.venv/
+__pycache__/
+
+# personal notes, do not publish
+private/
